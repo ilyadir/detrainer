@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DE Interview Trainer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>DE Interview Trainer</h1>
+        <p>Тренажер собеседований Data Engineer (Middle)</p>
+      </header>
+
+      <section class="stats" aria-label="Статистика">
+        <div class="stat-card"><span>Пройдено</span><strong id="completedCount">0</strong></div>
+        <div class="stat-card"><span>Всего карточек</span><strong id="totalCount">0</strong></div>
+        <div class="stat-card"><span>Покрытие</span><strong id="coverage">0%</strong></div>
+        <div class="stat-card"><span>Закрепление</span><strong id="retention">0%</strong></div>
+      </section>
+
+      <section class="controls">
+        <label>
+          Раздел:
+          <select id="topicFilter"></select>
+        </label>
+        <button id="resetProgress" type="button">Сбросить прогресс</button>
+      </section>
+
+      <section class="card" aria-live="polite">
+        <h2 id="question">Загрузка...</h2>
+        <div id="answer" class="answer blurred"></div>
+        <p id="source"></p>
+        <div class="card-actions">
+          <button id="toggleAnswer" type="button">Показать ответ</button>
+          <button id="markDone" type="button">Отметить как пройдено</button>
+          <button id="nextCard" type="button">Следующий вопрос</button>
+        </div>
+      </section>
+    </main>
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
